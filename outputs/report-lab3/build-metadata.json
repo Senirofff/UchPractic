@@ -1,0 +1,22 @@
+{
+  "reference_sha256": "aecd289e0388f713e438cb91c7b67449221b20bc501525cb279377ecfe40addc",
+  "changed_parts": [
+    "word/_rels/document.xml.rels",
+    "word/document.xml",
+    "word/settings.xml"
+  ],
+  "added_figures": [
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30
+  ],
+  "new_paragraphs": 47,
+  "output": "C:\\Users\\Denis\\neko-plush\\outputs\\report-lab3\\report.docx"
+}

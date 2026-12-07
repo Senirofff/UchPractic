@@ -1,0 +1,18 @@
+{
+  "source_sha256": "7da45aabd81e37d8db273df7614e169de642eb036567acedd4748d08c57a230c",
+  "changed_parts": [
+    "word/media/image11.png",
+    "word/media/image13.png",
+    "word/media/image25.png",
+    "word/media/image26.png",
+    "word/media/image28.png"
+  ],
+  "changed_figures": [
+    11,
+    13,
+    25,
+    26,
+    28
+  ],
+  "all_other_parts_identical": true
+}

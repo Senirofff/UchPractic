@@ -1,0 +1,5 @@
+.tools/
+.runtime/
+backend/target/
+.env
+*.log

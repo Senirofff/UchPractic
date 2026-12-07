@@ -4,14 +4,12 @@
   "version": "1.0.0",
   "type": "module",
   "scripts": {
-    "dev": "node server/index.js --dev",
+    "dev": "vite",
     "build": "vite build",
-    "preview": "node server/index.js",
-    "start": "node server/index.js",
-    "test": "node --test tests/auth.test.js"
+    "preview": "vite preview",
+    "start": "vite"
   },
   "dependencies": {
-    "express": "^5.3.0",
     "react": "^19.2.0",
     "react-dom": "^19.2.0",
     "react-router-dom": "^7.18.7"

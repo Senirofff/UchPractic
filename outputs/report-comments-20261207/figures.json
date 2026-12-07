@@ -1,0 +1,147 @@
+[
+  {
+    "n": 1,
+    "caption": "Рисунок  - Подключение основного компонента и стилей",
+    "media": "word/media/image1.png"
+  },
+  {
+    "n": 2,
+    "caption": "Рисунок  - Массив товаров и формирование карточек в App",
+    "media": "word/media/image2.png"
+  },
+  {
+    "n": 3,
+    "caption": "Рисунок  - Исходный код компонента ProductCard",
+    "media": "word/media/image3.png"
+  },
+  {
+    "n": 4,
+    "caption": "Рисунок  - Независимые счётчики после добавления товаров",
+    "media": "word/media/image4.png"
+  },
+  {
+    "n": 5,
+    "caption": "Рисунок  - Сетка каталога и основные стили карточек",
+    "media": "word/media/image5.png"
+  },
+  {
+    "n": 6,
+    "caption": "Рисунок  - Первый экран приложения при ширине 390 px",
+    "media": "word/media/image6.png"
+  },
+  {
+    "n": 7,
+    "caption": "Рисунок  - Общий вид каталога в исходном состоянии",
+    "media": "word/media/image7.png"
+  },
+  {
+    "n": 8,
+    "caption": "Рисунок  - Меню и маршруты приложения",
+    "media": "word/media/image8.png"
+  },
+  {
+    "n": 9,
+    "caption": "Рисунок  - Каталог из десяти товаров",
+    "media": "word/media/image9.png"
+  },
+  {
+    "n": 10,
+    "caption": "Рисунок  - Добавление и удаление товаров в cartReducer",
+    "media": "word/media/image10.png"
+  },
+  {
+    "n": 11,
+    "caption": "Рисунок  - Сохранение корзины и вычисление итогов",
+    "media": "word/media/image11.png"
+  },
+  {
+    "n": 12,
+    "caption": "Рисунок  - Состав корзины и итоговая сумма",
+    "media": "word/media/image12.png"
+  },
+  {
+    "n": 13,
+    "caption": "Рисунок  - Состояние темы и атрибут data-theme",
+    "media": "word/media/image13.png"
+  },
+  {
+    "n": 14,
+    "caption": "Рисунок  - Корзина в тёмной теме",
+    "media": "word/media/image14.png"
+  },
+  {
+    "n": 15,
+    "caption": "Рисунок  - Регистрация пользователя",
+    "media": "word/media/image15.png"
+  },
+  {
+    "n": 16,
+    "caption": "Рисунок  - Отправка формы и переход после входа",
+    "media": "word/media/image16.png"
+  },
+  {
+    "n": 17,
+    "caption": "Рисунок  - Проверка пароля на сервере",
+    "media": "word/media/image17.png"
+  },
+  {
+    "n": 18,
+    "caption": "Рисунок  - Проверка доступа к личному кабинету",
+    "media": "word/media/image18.png"
+  },
+  {
+    "n": 19,
+    "caption": "Рисунок  - Воспроизведение звука и очистка эффекта",
+    "media": "word/media/image19.png"
+  },
+  {
+    "n": 20,
+    "caption": "Рисунок  - Результат нажатия кнопки оплаты",
+    "media": "word/media/image20.png"
+  },
+  {
+    "n": 21,
+    "caption": "Рисунок  - Миграция баланса и связей корзины с товарами и услугами",
+    "media": "word/media/image21.png"
+  },
+  {
+    "n": 22,
+    "caption": "Рисунок  - Получение JSON и обработка ошибочного ответа API",
+    "media": "word/media/image22.png"
+  },
+  {
+    "n": 23,
+    "caption": "Рисунок 23 - Карточки услуг с описанием, длительностью и ценой",
+    "media": "word/media/image23.png"
+  },
+  {
+    "n": 24,
+    "caption": "Рисунок 24 - Сообщения при отправке пустой формы регистрации",
+    "media": "word/media/image24.png"
+  },
+  {
+    "n": 25,
+    "caption": "Рисунок 25 - Разделение корзины и удаление позиции кнопкой «−»",
+    "media": "word/media/image25.png"
+  },
+  {
+    "n": 26,
+    "caption": "Рисунок 26 - Проверка владельца записи и списание средств с баланса",
+    "media": "word/media/image26.png"
+  },
+  {
+    "n": 27,
+    "caption": "Рисунок 27 - Отказ в оплате при недостаточном балансе",
+    "media": "word/media/image27.png"
+  },
+  {
+    "n": 28,
+    "caption": "Рисунок 28 - Таймер уведомления и выбор звука по результату оплаты",
+    "media": "word/media/image28.png"
+  },
+  {
+    "n": 29,
+    "caption": "Рисунок 29 - Результаты интеграционных тестов сервера и сборки клиента",
+    "media": "word/media/image29.png"
+  }
+]
